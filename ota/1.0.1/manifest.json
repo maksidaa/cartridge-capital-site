@@ -1,4 +1,4 @@
 {
- "manifest": "{\"native\":\"1.0.1\",\"seq\":202612021714,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.1/202612021714.zip\",\"sha256\":\"94b88654df3b401de6456fad2cdd3e810952097ddc648669147cc6a0c64a4257\",\"size\":2222872,\"notes\":\"Project hype and advertising. Source commit 2fdccfa2b330b6b90355d5fde6455d1cc956fe6f\",\"created\":\"2026-12-02T17:14:12.666Z\"}",
- "signature": "UJqcP41/BL6kFFjqPWmljtwIQUuVhViOoeXfjdn6+GybMuK9f+HmsSotMVTfntNJ9+zyEyYBxjV/NwuIw68pkw=="
+ "manifest": "{\"native\":\"1.0.1\",\"seq\":202612091714,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.1/202612091714.zip\",\"sha256\":\"71dfc08c2d25537d15ea4743018991c02154c8c14e87edf33da10150a3536817\",\"size\":2248903,\"notes\":\"Source commit f5d43111 (f5d4311118366b5583a590b8e706223d00f0b659)\",\"created\":\"2026-12-09T23:14:43.455Z\"}",
+ "signature": "fbws6HD9jGRTqsbE8l2UtRorSBB1GVEeWgEUrobDgonp0VJWoiuFiP2jNyH/UzXwSQGyg91VPnbfXksbBD327Q=="
 }
