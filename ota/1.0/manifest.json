@@ -1,4 +1,4 @@
 {
- "manifest": "{\"native\":\"1.0\",\"seq\":202612101018,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0/202612101018.zip\",\"sha256\":\"38c55ba8271dd7366e803a6878375a6f4a2b1e35d5dbeb9f5251bbf4abe6cd40\",\"size\":2251261,\"notes\":\"Source commit 9a622e98 (9a622e98ba98b7bee634a77e22461c941e494e2f)\",\"created\":\"2026-12-10T16:18:27.360Z\"}",
- "signature": "CYZ/1tuwFy2kn4WfjFeX7OzZ/Oxn3dRnHJlohYbWw8M2e4gIlioGi3sW0+JEAIeKNyIviemqBwNxEbfaqtuhDQ=="
+ "manifest": "{\"native\":\"1.0\",\"seq\":202612101024,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0/202612101024.zip\",\"sha256\":\"e5e534c97616430d2661acef13c61421fab19dd4e836d35b37cf056f91bb8f95\",\"size\":2222872,\"notes\":\"Rollback to hype-meter build. Source commit 2fdccfa2 (2fdccfa2b330b6b90355d5fde6455d1cc956fe6f)\",\"created\":\"2026-12-10T16:24:50.014Z\"}",
+ "signature": "JKZLMG2gyj3nW0KbduOmZx7tZyf0D/0Wy/69WS5VpqiT2I/tj0MNyL3JlzRWO0YH9UWmlzEAEGkH+RTch0th1Q=="
 }
