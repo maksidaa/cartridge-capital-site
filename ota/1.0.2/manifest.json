@@ -1,4 +1,4 @@
 {
- "manifest": "{\"native\":\"1.0.2\",\"seq\":202612151245,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.2/202612151245.zip\",\"sha256\":\"fe7e14db6d00020bffc6fe295fc3f8c3f4c902a373c3b7c9676d63bb99422eb3\",\"size\":2352442,\"notes\":\"Source commit 01475174 (014751742313a0d147beb01950ec702e5b95efec)\",\"created\":\"2026-12-15T18:45:12.307Z\"}",
- "signature": "z0aarQEmg65NIGL21gGCj2Hl1HkJJ8vIdARderSUyOYctj7a3HdocsM8F9lPfqpBYa3Hb3rdUH0qzYcq/8ry3A=="
+ "manifest": "{\"native\":\"1.0.2\",\"seq\":202612151255,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.2/202612151255.zip\",\"sha256\":\"81eec8edc3cd8fecda739deec7cc85f42a1e9c3a3dd8b706859cdbbb64ec563c\",\"size\":2352507,\"notes\":\"Source commit aec8c023 (aec8c02307d1e3567796993d8eb38a38096f836c)\",\"created\":\"2026-12-15T18:55:56.436Z\"}",
+ "signature": "m5zcqaNire6ftfyV6Hor63zfGvB/nqckRW1CoBpnUmouTJVwKvYlYvAXkqb403Dztz+O5uItRtBexRFzynpLSQ=="
 }
