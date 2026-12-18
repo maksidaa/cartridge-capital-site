@@ -1,4 +1,4 @@
 {
- "manifest": "{\"native\":\"1.0.1\",\"seq\":202612162243,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.1/202612162243.zip\",\"sha256\":\"501f337d2d3874587e6ef3b4eccd72c768a344f3c8eb812dae54c36b6777ca4b\",\"size\":2497170,\"notes\":\"Source commit 6bca4184 (6bca41842b5909ac8d8585891513b8779d644bc7)\",\"created\":\"2026-12-17T04:44:42.105Z\"}",
- "signature": "PZ8N7pV+5VO7nW1pgzSILBjA4PO5DzFOZhllNjDvPNY1CzUvM6YLZVBOnFcCIGMdig6LquTq9+T3BLAEE14Vyw=="
+ "manifest": "{\"native\":\"1.0.1\",\"seq\":202612171856,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.1/202612171856.zip\",\"sha256\":\"229601ade324b359a589674569401c55873b01df2c7e4e0a9d2cb4d9c5125100\",\"size\":2539395,\"notes\":\"Build a permanent Mars colony, choose a mining lander, replay space milestones and find actions faster. Source 4272743669281ab1a7337543c29f25ad50e64ead\",\"created\":\"2026-12-18T00:56:41.007Z\"}",
+ "signature": "yvvgSvE9eRCPZh9aInZBuIzTnNhDU8T1aQeqxZjMYG3SdKc+Eb3czbZRSfEWGCdCZypadK4zgAUf4xoGDjIRRA=="
 }
