@@ -1,4 +1,4 @@
 {
- "manifest": "{\"native\":\"1.0.2\",\"seq\":202612171856,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.2/202612171856.zip\",\"sha256\":\"4cf90432e44598c9dd5648810febf7035b4f073e1f83f2820b015cb07e7142b9\",\"size\":2539395,\"notes\":\"Build a permanent Mars colony, choose a mining lander, replay space milestones and find actions faster. Source 4272743669281ab1a7337543c29f25ad50e64ead\",\"created\":\"2026-12-18T00:56:41.594Z\"}",
- "signature": "Y/at1rP2q1cRE0FZwYm2JUzxjv0R75tk8hdx7kefp3G/mp+5a1+NX1hFYlYJKt7KswZQb4HyqGVn2j7QtgGBPg=="
+ "manifest": "{\"native\":\"1.0.2\",\"seq\":202612190335,\"url\":\"https://maksidaa.github.io/cartridge-capital-site/ota/1.0.2/202612190335.zip\",\"sha256\":\"76f202379d6b43e7301f10ec8d1ef127cc87fc98b3a4c89208f4180205bbdb46\",\"size\":2549387,\"notes\":\"Find Rocket Lab in Space, manage space projects in one place and preview stock sales before you sell. Source e803db7545670df3bd7aaafa2487057b70acf94a\",\"created\":\"2026-12-19T09:35:30.774Z\"}",
+ "signature": "1fF6ASVT9nYWpuYwoaeh/zgRm+KsTw00is3rACILKpyu6ckYvt2savAwpKjSgfwltSkCd+bInt88k8yfs5cfrg=="
 }
